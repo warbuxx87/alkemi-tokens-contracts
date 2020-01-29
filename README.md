@@ -1,12 +1,16 @@
-# Alkemi Protocol ERC20 Tokens [![Build Status](https://travis-ci.com/project-alkemi/alkemi-tokens-contracts.svg?branch=master)](https://travis-ci.com/project-alkemi/alkemi-tokens-contracts) [![CircleCI](https://circleci.com/gh/project-alkemi/alkemi-tokens-contracts/tree/master.svg?style=svg)](https://circleci.com/gh/project-alkemi/alkemi-tokens-contracts/tree/master)
+# Alkemi Protocol ERC20 Tokens
+
+[![Build Status](https://travis-ci.com/project-alkemi/alkemi-tokens-contracts.svg?branch=master)](https://travis-ci.com/project-alkemi/alkemi-tokens-contracts) [![CircleCI](https://circleci.com/gh/project-alkemi/alkemi-tokens-contracts/tree/master.svg?style=svg)](https://circleci.com/gh/project-alkemi/alkemi-tokens-contracts/tree/master)![Built on Ethereum](https://img.shields.io/badge/solidity-black?style=flat&logo=ethereum)
+
+---
 
 ## Local development chain
 
-For local development it is recommended to use 
-[ganache](http://truffleframework.com/ganache/) to run a local development 
+For local development it is recommended to use
+[ganache](http://truffleframework.com/ganache/) to run a local development
 chain. Using the ganache simulator no full Ethereum node is required.
 
-We use the default ganache-cli command to confgure and run a local 
+We use the default ganache-cli command to confgure and run a local
 development ganache.
 
     $ npm run ganache (or ganache-cli --port 8545)
@@ -70,7 +74,7 @@ $ openzeppelin call --to deployedProxyAddress -n development
 ## Upgradeable contracts
 
 We use OpenZeppelin SDK for upgradeablity of the different contracts.
-Refer to the [OpenZeppelin SDK documentation](https://docs.openzeppelin.com/sdk/2.5/) 
+Refer to the [OpenZeppelin SDK documentation](https://docs.openzeppelin.com/sdk/2.5/)
 for more details.
 
 ## Issues
